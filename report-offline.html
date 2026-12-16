@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Звіт про ціни грама золота</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#5b6475; --gold:#b7791f; --gold-light:#fff8df; --line:#dde2ea; --card:#f7f8fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; color:var(--ink); background:#eef1f5; line-height:1.5; }
+    main { max-width:1100px; margin:32px auto; padding:32px; background:#fff; border-radius:18px; box-shadow:0 10px 35px rgba(23,32,51,.10); }
+    header { border-bottom:3px solid var(--gold); padding-bottom:18px; margin-bottom:24px; }
+    h1,h2 { line-height:1.2; }
+    h1 { margin:.15em 0; font-size:clamp(1.65rem,4vw,2.5rem); }
+    h2 { margin:28px 0 12px; font-size:1.25rem; }
+    .eyebrow { color:var(--gold); font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    .meta { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px 18px; margin:16px 0 0; }
+    .meta div { min-width:0; }
+    .meta dt { color:var(--muted); font-size:.82rem; }
+    .meta dd { margin:2px 0 0; overflow-wrap:anywhere; font-weight:700; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; }
+    .card span { display:block; color:var(--muted); font-size:.82rem; }
+    .card strong { display:block; margin-top:4px; font-size:1.25rem; color:#7a5208; overflow-wrap:anywhere; }
+    .table-wrap { width:100%; overflow-x:auto; border:1px solid var(--line); border-radius:12px; }
+    table { width:100%; border-collapse:collapse; }
+    th,td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; }
+    th { background:var(--gold-light); }
+    tbody tr:last-child td { border-bottom:none; }
+    .number { text-align:right; font-variant-numeric:tabular-nums; }
+    .empty { color:var(--muted); background:var(--card); border-radius:10px; padding:14px; }
+    .note { color:var(--muted); font-size:.9rem; }
+    @media (max-width:600px) { main { margin:0; border-radius:0; padding:20px 14px; } th,td { padding:8px; } }
+    @media print { body { background:#fff; } main { max-width:none; margin:0; box-shadow:none; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Варіант № 14 · Ціна грама золота</div>
+    <h1>Звіт про ціни грама золота</h1>
+    <dl class="meta">
+      <div><dt>Предметний параметр</dt><dd>2025</dd></div>
+      <div><dt>Походження набору</dt><dd>goldprice</dd></div>
+      <div><dt>Режим поточного запуску</dt><dd>offline</dd></div>
+      <div><dt>Час отримання даних</dt><dd>2026-12-16T14:36:08Z</dd></div>
+      <div><dt>Час створення звіту</dt><dd>2026-12-16T14:36:26Z</dd></div>
+      <div><dt>Seed</dt><dd>42</dd></div>
+    </dl>
+  </header>
+
+  <section>
+    <h2>Основні показники</h2>
+    <div class="cards">
+      <div class="card"><span>Кількість</span><strong>20</strong></div>
+      <div class="card"><span>Сума (PLN)</span><strong>5917.20</strong></div>
+      <div class="card"><span>Мінімум (PLN)</span><strong>109.46</strong></div>
+      <div class="card"><span>Максимум (PLN)</span><strong>515.85</strong></div>
+      <div class="card"><span>Середнє (PLN)</span><strong>295.86</strong></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Повний набір значень</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Позиція</th><th scope="col">Ціна (PLN)</th></tr></thead>
+        <tbody>
+        <tr><td class="number">1</td><td class="number">165.40</td></tr><tr><td class="number">2</td><td class="number">430.46</td></tr><tr><td class="number">3</td><td class="number">466.34</td></tr><tr><td class="number">4</td><td class="number">152.84</td></tr><tr><td class="number">5</td><td class="number">261.50</td></tr><tr><td class="number">6</td><td class="number">398.17</td></tr><tr><td class="number">7</td><td class="number">113.72</td></tr><tr><td class="number">8</td><td class="number">424.60</td></tr><tr><td class="number">9</td><td class="number">365.20</td></tr><tr><td class="number">10</td><td class="number">184.89</td></tr><tr><td class="number">11</td><td class="number">420.90</td></tr><tr><td class="number">12</td><td class="number">131.53</td></tr><tr><td class="number">13</td><td class="number">258.60</td></tr><tr><td class="number">14</td><td class="number">245.75</td></tr><tr><td class="number">15</td><td class="number">219.83</td></tr><tr><td class="number">16</td><td class="number">298.86</td></tr><tr><td class="number">17</td><td class="number">109.46</td></tr><tr><td class="number">18</td><td class="number">245.75</td></tr><tr><td class="number">19</td><td class="number">507.55</td></tr><tr><td class="number">20</td><td class="number">515.85</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Розподіл за предметними категоріями</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Категорія</th><th scope="col" class="number">Кількість</th></tr></thead>
+        <tbody>
+        <tr><td>Низька (100–199.99)</td><td class="number">6</td></tr><tr><td>Помірна (200–299.99)</td><td class="number">6</td></tr><tr><td>Висока (300–449.99)</td><td class="number">5</td></tr><tr><td>Пікова (450–600)</td><td class="number">3</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Повтори</h2>
+    
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Ціна (PLN)</th><th scope="col" class="number">Частота</th></tr></thead>
+        <tbody><tr><td class="number">245.75</td><td class="number">2</td></tr></tbody>
+      </table>
+    </div>
+    
+  </section>
+
+  <section>
+    <h2>Пояснення</h2>
+    <p class="note">Кількість — розмір набору; сума, мінімум, максимум і середнє обчислюються заново з первинних значень. У таблицях і картках числа PLN показано з двома знаками після коми для читабельності; у JSON зберігаються повні числові значення без попереднього округлення.</p>
+  </section>
+</main>
+</body>
+</html>
